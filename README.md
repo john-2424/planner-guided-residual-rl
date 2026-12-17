@@ -185,8 +185,6 @@ The main switches (`RESIDUAL_USE_GATE`, `GRASP_GATE_MODE`, the perturbation rang
 
 Built on [PyBullet](https://github.com/bulletphysics/bullet3) (the Franka Emika Panda, table, plane and cube models are loaded from `pybullet_data` and are not redistributed here), [TorchRL](https://github.com/pytorch/rl) and [TensorDict](https://github.com/pytorch/tensordict), [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) and [PyTorch](https://pytorch.org/).
 
-Graduate Robot Learning course project, Spring 2026.
-
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
